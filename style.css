@@ -248,14 +248,25 @@ p { margin: 0; }
 }
 .ko h2 { letter-spacing: .08em; }
 .back {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   margin-bottom: 24px;
-  color: var(--muted);
-  font-size: .9rem;
-  font-weight: 500;
+  padding: 7px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--body);
+  font-size: .88rem;
+  font-weight: 600;
   text-decoration: none;
+  transition: border-color .15s, color .15s, box-shadow .15s;
 }
-.back:hover { color: var(--accent); }
+.back:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: 0 4px 14px rgba(67, 56, 202, .10);
+}
 .photo-rect {
   display: block;
   width: 100%;
