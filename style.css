@@ -332,6 +332,7 @@ p { margin: 0; }
   .records { grid-template-columns: repeat(2, 1fr); gap: 24px 20px; }
   .record-num { font-size: 2rem; }
   .pub h3 { min-height: 4.35em; }
+  .br-wide { display: none; }
   .entry { flex-direction: column; gap: 2px; }
   .date { white-space: normal; }
 }
